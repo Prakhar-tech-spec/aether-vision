@@ -14,9 +14,12 @@ import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <span className="text-sm font-semibold tracking-widest text-black">
-      AETHER VISIONS
-    </span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M2 7L12 12L22 7" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M12 12V22" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
+    </svg>
+    <span className="font-bold text-black">AETHER</span>
   </Link>
 );
 
@@ -25,7 +28,7 @@ const Header = () => {
     <header className="absolute top-0 left-0 right-0 z-50 bg-transparent">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
-        <div className="flex items-center gap-6">
+        <div className="hidden md:flex items-center gap-6">
           <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
           <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
           <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
@@ -40,18 +43,18 @@ const HeroSection = () => {
     <section className="relative pt-20 bg-white text-black min-h-screen flex flex-col justify-center">
       <div className="container mx-auto px-4 md:px-6 py-24 md:py-32 text-center">
         <div className="relative">
-          <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-0">
+          <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-10">
             Immersive
             <br />
             <span className="text-primary">Visual</span> Agency
           </h1>
-          <div className="absolute inset-0 flex justify-center items-end mt-24">
+          <div className="absolute inset-0 flex justify-center items-center mt-8">
             <Image
               src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
-              width={500}
-              height={500}
+              width={450}
+              height={450}
               alt="Futuristic Robot"
-              className="z-10 object-contain"
+              className="z-0 object-contain"
               data-ai-hint="futuristic robot liquid metal"
             />
           </div>
