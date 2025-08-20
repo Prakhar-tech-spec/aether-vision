@@ -54,11 +54,18 @@ const HeroSection = () => {
             />
           </div>
         </div>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pb-12 z-20 mt-auto pt-12">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center z-20 mt-auto pt-12">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
           <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
             WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
           </Button>
+        </div>
+        <div className="flex justify-between items-center mt-12 mb-4 w-full px-4 md:px-6 pt-8">
+            <p className="text-sm font-medium">AETHER VISION©</p>
+            <div>
+                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
+                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>X / TWITTER</Link>
+            </div>
         </div>
       </div>
     </section>
@@ -207,13 +214,6 @@ const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 text-center py-24">
-        <div className="flex justify-between items-center mb-12">
-            <p className="text-sm font-medium">AETHER VISION©</p>
-            <div>
-                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
-                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>X / TWITTER</Link>
-            </div>
-        </div>
         <h2 className="text-6xl md:text-8xl font-medium mb-8">
           Let's Define the <br/> Future
         </h2>
