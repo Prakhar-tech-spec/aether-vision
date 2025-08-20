@@ -59,8 +59,8 @@ const HeroSection = () => {
                 />
             </div>
             <div className="relative z-20 flex flex-col sm:flex-row gap-4 justify-center items-center pb-8">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
-                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
+                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full">
                     WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
                 </Button>
             </div>
