@@ -210,6 +210,14 @@ const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 text-center py-24">
+        <div className="flex h-20 items-center justify-between px-4 md:px-6">
+          <Logo />
+          <div className="hidden md:flex items-center gap-6">
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+          </div>
+        </div>
         <h2 className="text-6xl md:text-8xl font-medium mb-8">
           Let's Define the <br/> Future
         </h2>
