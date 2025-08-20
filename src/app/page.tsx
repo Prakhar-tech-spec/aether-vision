@@ -43,16 +43,6 @@ const HeroSection = () => {
             <br />
             <span className="text-primary">Visual</span> Agency
           </h1>
-          <div className="absolute inset-0 flex justify-center items-center mt-8">
-            <Image
-              src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
-              width={450}
-              height={450}
-              alt="Futuristic Robot"
-              className="z-0 object-contain"
-              data-ai-hint="futuristic robot liquid metal"
-            />
-          </div>
         </div>
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center z-20 mt-auto pt-12">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
@@ -60,7 +50,17 @@ const HeroSection = () => {
             WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
           </Button>
         </div>
-        <div className="flex justify-between items-center mt-12 mb-4 w-full px-4 md:px-6 pt-8">
+        <div className="mt-auto pt-8">
+            <Image
+              src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
+              width={450}
+              height={450}
+              alt="Futuristic Robot"
+              className="z-0 object-contain inline-block"
+              data-ai-hint="futuristic robot liquid metal"
+            />
+        </div>
+        <div className="flex justify-between items-center mt-auto mb-4 w-full px-4 md:px-6 pt-8">
             <p className="text-sm font-medium">AETHER VISION©</p>
             <div>
                 <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
@@ -98,7 +98,7 @@ const ServicesSection = () => {
 
   return (
     <section>
-      <div>
+      <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {services.map((service, index) => (
           <Card
