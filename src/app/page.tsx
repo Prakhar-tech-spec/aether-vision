@@ -262,12 +262,24 @@ export default function Home() {
     <div className="bg-background text-foreground min-h-screen antialiased">
       <Header />
       <main className="space-y-4 p-4">
+        <div className="rounded-2xl overflow-hidden">
         <HeroSection />
+        </div>
+        <div className="rounded-2xl overflow-hidden">
         <ServicesSection />
+        </div>
+        <div className="rounded-2xl overflow-hidden">
         <ProjectsSection />
+        </div>
+        <div className="rounded-2xl overflow-hidden">
         <AccoladesSection />
+        </div>
+        <div className="rounded-2xl overflow-hidden">
         <CtaSection />
+        </div>
+        <div className="rounded-2xl overflow-hidden">
         <Footer />
+        </div>
       </main>
     </div>
   );
