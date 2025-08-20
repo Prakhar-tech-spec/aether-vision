@@ -52,7 +52,7 @@ const HeroSection = () => {
           </div>
           <div className="relative flex justify-center items-center">
             <Image
-              src="https://placehold.co/600x600.png"
+              src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
               width={600}
               height={600}
               alt="Futuristic Robot"
@@ -186,7 +186,7 @@ const AccoladesSection = () => {
   return (
     <section className="py-24 bg-background text-foreground">
       <div className="container mx-auto px-4 md:px-6">
-        <h2 className="text-3xl font-bold mb-12">Accolades</h2>
+        <h2 className="text-3xl font-bold mb-12 text-foreground">Accolades</h2>
         <div className="space-y-8">
             {accolades.map((accolade, index) => (
                 <div key={index} className="flex justify-between items-center border-b border-border pb-4">
