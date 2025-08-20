@@ -228,7 +228,7 @@ const CtaSection = () => {
               width={300}
               height={300}
               alt="Futuristic Robot"
-              className="z-10 relative top-8"
+              className="z-10 relative top-4"
               data-ai-hint="futuristic robot liquid metal"
             />
           </div>
