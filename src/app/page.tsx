@@ -229,25 +229,6 @@ const CtaSection = () => {
   );
 };
 
-const Footer = () => {
-  return (
-    <footer className="py-8 bg-transparent text-foreground">
-      <div className="container mx-auto px-4 md:px-6">
-        <Separator className="mb-8 bg-border" />
-        <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-muted-foreground">
-            &copy; 2024 Aether Vision.
-          </p>
-          <div className="flex gap-4">
-            <Link href="#" prefetch={false} className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link href="#" prefetch={false} className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</Link>
-          </div>
-        </div>
-      </div>
-    </footer>
-  );
-};
-
 export default function Home() {
   return (
     <div className="bg-black text-foreground min-h-screen antialiased">
@@ -259,7 +240,6 @@ export default function Home() {
         <AccoladesSection />
         <CtaSection />
       </main>
-      <Footer />
     </div>
   );
 }
