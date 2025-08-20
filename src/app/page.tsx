@@ -15,11 +15,11 @@ import Link from "next/link";
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
-      <path d="M2 7L12 12L22 7" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
-      <path d="M12 12V22" stroke="black" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M12 2L2 7V17L12 22L22 17V7L12 2Z" stroke="white" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M2 7L12 12L22 7" stroke="white" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M12 12V22" stroke="white" strokeWidth="2" strokeLinejoin="round"/>
     </svg>
-    <span className="font-bold text-black">AETHER</span>
+    <span className="font-bold text-white">AETHER</span>
   </Link>
 );
 
@@ -29,9 +29,9 @@ const Header = () => {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
         <div className="hidden md:flex items-center gap-6">
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-semibold text-white flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-semibold text-white flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-semibold text-white flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
       </div>
     </header>
@@ -259,7 +259,7 @@ const Footer = () => {
 
 export default function Home() {
   return (
-    <div className="bg-background text-foreground min-h-screen antialiased">
+    <div className="bg-background text-foreground min-h-screen antialiased overflow-hidden">
       <Header />
       <main className="flex-grow">
         <HeroSection />

@@ -21,7 +21,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased bg-black p-4">
-        <div className="border-[1px] border-border rounded-2xl">
+        <div className="border-[1px] border-border rounded-2xl overflow-hidden">
             {children}
         </div>
         <Toaster />
