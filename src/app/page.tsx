@@ -213,7 +213,7 @@ const CtaSection = () => {
         <h2 className="text-6xl md:text-8xl font-medium mb-8">
           Let's Define the <br/> Future
         </h2>
-        <Button size="lg">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
+        <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
         <div className="relative flex justify-center items-center mt-16">
             <Image
               src="https://placehold.co/400x400.png"
