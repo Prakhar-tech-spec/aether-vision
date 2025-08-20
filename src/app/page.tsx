@@ -40,7 +40,7 @@ const Header = () => {
 
 const HeroSection = () => {
   return (
-    <section className="relative pt-20 bg-white text-black min-h-screen flex flex-col justify-center">
+    <section className="relative pt-20 bg-white text-black min-h-screen flex flex-col justify-center rounded-2xl">
       <div className="container mx-auto px-4 md:px-6 py-24 md:py-32 text-center">
         <div className="relative">
           <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-10">
@@ -95,8 +95,8 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="py-4 bg-background text-foreground">
-      <div className="container mx-auto px-4 md:px-6">
+    <section className="bg-background text-foreground rounded-2xl">
+      <div className="container mx-auto px-4 md:px-6 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {services.map((service, index) => (
           <Card
@@ -146,8 +146,8 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-white text-black">
-      <div className="container mx-auto px-4 md:px-6 space-y-20">
+    <section className="bg-white text-black rounded-2xl">
+      <div className="container mx-auto px-4 md:px-6 space-y-20 py-24">
         {projects.map((project, index) => (
           <div key={index} className="grid md:grid-cols-2 gap-12 items-center">
             <div className={`space-y-4 ${index % 2 !== 0 ? 'md:order-2' : ''}`}>
@@ -188,8 +188,8 @@ const AccoladesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-background text-foreground">
-      <div className="container mx-auto px-4 md:px-6">
+    <section className="bg-card text-foreground rounded-2xl">
+      <div className="container mx-auto px-4 md:px-6 py-24">
         <h2 className="text-3xl font-bold mb-12 text-foreground">Accolades</h2>
         <div className="space-y-8">
             {accolades.map((accolade, index) => (
@@ -210,8 +210,8 @@ const AccoladesSection = () => {
 
 const CtaSection = () => {
   return (
-    <section className="py-24 bg-white text-black">
-      <div className="container mx-auto px-4 md:px-6 text-center">
+    <section className="bg-white text-black rounded-2xl">
+      <div className="container mx-auto px-4 md:px-6 text-center py-24">
         <div className="flex justify-between items-center mb-12">
             <p className="text-sm font-semibold">AETHER VISION©</p>
             <div>
@@ -240,7 +240,7 @@ const CtaSection = () => {
 
 const Footer = () => {
   return (
-    <footer className="py-8 bg-background text-foreground">
+    <footer className="py-8 bg-transparent text-foreground">
       <div className="container mx-auto px-4 md:px-6">
         <Separator className="mb-8 bg-border" />
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
@@ -259,32 +259,16 @@ const Footer = () => {
 
 export default function Home() {
   return (
-    <div className="bg-background text-foreground min-h-screen antialiased">
-      <div className="rounded-2xl overflow-hidden border border-border">
-        <Header />
-        <main>
-          <div className="space-y-4">
-            <div className="rounded-2xl overflow-hidden">
-              <HeroSection />
-            </div>
-            <div className="rounded-2xl overflow-hidden">
-              <ServicesSection />
-            </div>
-            <div className="rounded-2xl overflow-hidden">
-              <ProjectsSection />
-            </div>
-            <div className="rounded-2xl overflow-hidden">
-              <AccoladesSection />
-            </div>
-            <div className="rounded-2xl overflow-hidden">
-              <CtaSection />
-            </div>
-            <div className="rounded-2xl overflow-hidden">
-              <Footer />
-            </div>
-          </div>
-        </main>
-      </div>
+    <div className="bg-black text-foreground min-h-screen antialiased p-4">
+      <Header />
+      <main className="space-y-4">
+        <HeroSection />
+        <ServicesSection />
+        <ProjectsSection />
+        <AccoladesSection />
+        <CtaSection />
+        <Footer />
+      </main>
     </div>
   );
 }
