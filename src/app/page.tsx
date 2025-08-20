@@ -101,11 +101,11 @@ const ServicesSection = () => {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="bg-card border-border p-8 rounded-xl"
+              className="bg-card border-border p-8 rounded-xl flex flex-col"
             >
-              <CardContent className="p-0 space-y-4">
+              <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
                 <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
-                <p className="text-muted-foreground">{service.description}</p>
+                <p className="text-muted-foreground flex-grow">{service.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {service.tags.map((tag) => (
                     <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
