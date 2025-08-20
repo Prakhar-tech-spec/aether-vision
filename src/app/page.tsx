@@ -50,7 +50,9 @@ const HeroSection = () => {
             WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
           </Button>
         </div>
-        <div className="mt-auto pt-8">
+        
+        <div className="flex justify-between items-end mt-auto mb-4 w-full px-4 md:px-6 pt-8">
+            <p className="text-sm font-medium">AETHER VISION©</p>
             <Image
               src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
               width={450}
@@ -59,9 +61,6 @@ const HeroSection = () => {
               className="z-0 object-contain inline-block"
               data-ai-hint="futuristic robot liquid metal"
             />
-        </div>
-        <div className="flex justify-between items-center mt-auto mb-4 w-full px-4 md:px-6 pt-8">
-            <p className="text-sm font-medium">AETHER VISION©</p>
             <div>
                 <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
                 <Link href="#" className="text-sm font-medium px-4" prefetch={false}>X / TWITTER</Link>
@@ -98,8 +97,7 @@ const ServicesSection = () => {
 
   return (
     <section>
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {services.map((service, index) => (
           <Card
             key={index}
@@ -116,7 +114,6 @@ const ServicesSection = () => {
             </CardContent>
           </Card>
         ))}
-        </div>
       </div>
     </section>
   );
