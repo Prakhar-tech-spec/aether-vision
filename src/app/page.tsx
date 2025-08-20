@@ -7,26 +7,28 @@ import {
 import { Separator } from "@/components/ui/separator";
 import {
   ArrowRight,
+  ArrowUpRight,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <span className="text-xl font-bold tracking-wider text-white">
-      Aether Vision
+    <span className="text-sm font-semibold tracking-widest text-black">
+      AETHER VISIONS
     </span>
   </Link>
 );
 
 const Header = () => {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm">
+    <header className="absolute top-0 left-0 right-0 z-50 bg-transparent">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
-        <div className="flex items-center gap-4">
-          <Button variant="outline">Watch Showreel</Button>
-          <Button>Contact Us</Button>
+        <div className="flex items-center gap-6">
+          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
       </div>
     </header>
@@ -35,33 +37,32 @@ const Header = () => {
 
 const HeroSection = () => {
   return (
-    <section className="pt-20 bg-white text-black">
-      <div className="container mx-auto px-4 md:px-6 py-24 md:py-32">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6 text-center md:text-left">
-            <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
-              Aether Vision
-            </h1>
-            <p className="text-zinc-600 max-w-md">Pioneering the future of digital experiences through cutting-edge visual design and immersive technology.</p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-              <Button size="lg">View Showcase</Button>
-              <Button size="lg" variant="outline" className="border-zinc-300">
-                Watch Showreel
-              </Button>
-            </div>
-          </div>
-          <div className="relative flex justify-center items-center">
+    <section className="relative pt-20 bg-white text-black min-h-screen flex flex-col justify-center">
+      <div className="container mx-auto px-4 md:px-6 py-24 md:py-32 text-center">
+        <div className="relative">
+          <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-0">
+            Immersive
+            <br />
+            <span className="text-primary">Visual</span> Agency
+          </h1>
+          <div className="absolute inset-0 flex justify-center items-end mt-24">
             <Image
               src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
-              width={600}
-              height={600}
+              width={500}
+              height={500}
               alt="Futuristic Robot"
-              className="z-10"
+              className="z-10 object-contain"
               data-ai-hint="futuristic robot liquid metal"
             />
           </div>
         </div>
       </div>
+       <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pb-12 z-20">
+          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
+          <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
+            WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
+          </Button>
+        </div>
     </section>
   );
 };
