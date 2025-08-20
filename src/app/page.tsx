@@ -95,26 +95,24 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="bg-background text-foreground rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-        {services.map((service, index) => (
-          <Card
-            key={index}
-            className="bg-card border-border p-8 rounded-xl flex flex-col h-[350px]"
-          >
-            <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
-              <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
-              <p className="text-muted-foreground flex-grow">{service.description}</p>
-              <div className="flex flex-wrap gap-2">
-                {service.tags.map((tag) => (
-                  <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
-                ))}
-              </div>
-            </CardContent>
-          </Card>
-        ))}
-        </div>
+    <section>
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      {services.map((service, index) => (
+        <Card
+          key={index}
+          className="bg-card border-border p-8 rounded-xl flex flex-col h-[380px]"
+        >
+          <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
+            <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
+            <p className="text-muted-foreground flex-grow">{service.description}</p>
+            <div className="flex flex-wrap gap-2">
+              {service.tags.map((tag) => (
+                <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
+              ))}
+            </div>
+          </CardContent>
+        </Card>
+      ))}
       </div>
     </section>
   );
@@ -146,7 +144,7 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section className="bg-white text-black rounded-2xl">
+    <section className="bg-white text-black rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 space-y-20 py-24">
         {projects.map((project, index) => (
           <div key={index} className="grid md:grid-cols-2 gap-12 items-center">
@@ -188,7 +186,7 @@ const AccoladesSection = () => {
   ];
 
   return (
-    <section className="bg-card text-foreground rounded-2xl">
+    <section className="bg-card text-foreground rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 py-24">
         <h2 className="text-3xl font-bold mb-12 text-foreground">Accolades</h2>
         <div className="space-y-8">
@@ -210,7 +208,7 @@ const AccoladesSection = () => {
 
 const CtaSection = () => {
   return (
-    <section className="bg-white text-black rounded-2xl">
+    <section className="bg-white text-black rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 text-center py-24">
         <div className="flex justify-between items-center mb-12">
             <p className="text-sm font-semibold">AETHER VISION©</p>
@@ -259,9 +257,9 @@ const Footer = () => {
 
 export default function Home() {
   return (
-    <div className="bg-black text-foreground min-h-screen antialiased p-4">
+    <div className="bg-black text-foreground min-h-screen antialiased">
       <Header />
-      <main className="space-y-4">
+      <main className="p-4 space-y-4">
         <HeroSection />
         <ServicesSection />
         <ProjectsSection />
