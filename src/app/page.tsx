@@ -40,8 +40,8 @@ const Header = () => {
 
 const HeroSection = () => {
   return (
-    <section className="relative pt-20 bg-white text-black min-h-screen flex flex-col justify-center rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 py-24 md:py-32 text-center">
+    <section className="bg-white text-black rounded-2xl">
+      <div className="container mx-auto px-4 md:px-6 pt-20 text-center min-h-screen flex flex-col justify-center">
         <div className="relative">
           <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-10">
             Immersive
@@ -59,13 +59,13 @@ const HeroSection = () => {
             />
           </div>
         </div>
-      </div>
-       <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pb-12 z-20">
+        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pb-12 z-20 mt-auto pt-12">
           <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
           <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
             WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
           </Button>
         </div>
+      </div>
     </section>
   );
 };
