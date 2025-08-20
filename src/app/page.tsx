@@ -222,7 +222,7 @@ const CtaSection = () => {
           Let's Define the <br/> Future
         </h2>
         <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
-        <div className="relative flex justify-center items-center pt-0 mt-8">
+        <div className="relative flex justify-center items-center pt-0 mt-16">
             <Image
               src="https://i.postimg.cc/m2JFX1dS/Screenshot-2025-08-21-at-4-21-24-AM-Photoroom-1.png"
               width={300}
