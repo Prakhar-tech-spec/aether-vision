@@ -14,7 +14,7 @@ import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <span className="font-bold text-black">AETHER</span>
+    <span className="font-medium text-black">AETHER</span>
   </Link>
 );
 
@@ -24,9 +24,9 @@ const Header = () => {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
         <div className="hidden md:flex items-center gap-6">
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-semibold text-black flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium text-black flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium text-black flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium text-black flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
       </div>
     </header>
@@ -38,7 +38,7 @@ const HeroSection = () => {
     <section className="bg-white text-black rounded-2xl">
       <div className="container mx-auto px-4 md:px-6 pt-20 text-center min-h-screen flex flex-col justify-center">
         <div className="relative">
-          <h1 className="text-7xl md:text-9xl font-bold tracking-tighter relative z-10">
+          <h1 className="text-7xl md:text-9xl font-medium tracking-tighter relative z-10">
             Immersive
             <br />
             <span className="text-primary">Visual</span> Agency
@@ -91,23 +91,25 @@ const ServicesSection = () => {
 
   return (
     <section>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-      {services.map((service, index) => (
-        <Card
-          key={index}
-          className="bg-card border-border p-8 rounded-xl flex flex-col h-[380px]"
-        >
-          <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
-            <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
-            <p className="text-muted-foreground flex-grow">{service.description}</p>
-            <div className="flex flex-wrap gap-2">
-              {service.tags.map((tag) => (
-                <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
-              ))}
-            </div>
-          </CardContent>
-        </Card>
-      ))}
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {services.map((service, index) => (
+          <Card
+            key={index}
+            className="bg-card border-border p-8 rounded-xl flex flex-col h-[380px]"
+          >
+            <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
+              <h3 className="text-2xl font-medium text-foreground">{service.title}</h3>
+              <p className="text-muted-foreground flex-grow">{service.description}</p>
+              <div className="flex flex-wrap gap-2">
+                {service.tags.map((tag) => (
+                  <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
+                ))}
+              </div>
+            </CardContent>
+          </Card>
+        ))}
+        </div>
       </div>
     </section>
   );
@@ -145,7 +147,7 @@ const ProjectsSection = () => {
           <div key={index} className="grid md:grid-cols-2 gap-12 items-center">
             <div className={`space-y-4 ${index % 2 !== 0 ? 'md:order-2' : ''}`}>
               <p className="text-sm text-zinc-500">PROJECT</p>
-              <h2 className="text-3xl font-bold">{project.title}</h2>
+              <h2 className="text-3xl font-medium">{project.title}</h2>
               <div className="flex flex-wrap gap-2">
                 {project.tags.map(tag => (
                    <Badge key={tag} variant="outline" className="border-zinc-300 text-zinc-600">{tag}</Badge>
@@ -183,12 +185,12 @@ const AccoladesSection = () => {
   return (
     <section className="bg-card text-foreground rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 py-24">
-        <h2 className="text-3xl font-bold mb-12 text-foreground">Accolades</h2>
+        <h2 className="text-3xl font-medium mb-12 text-foreground">Accolades</h2>
         <div className="space-y-8">
             {accolades.map((accolade, index) => (
                 <div key={index} className="flex justify-between items-center border-b border-border pb-4">
                     <div>
-                        <p className="font-semibold text-lg">{accolade.title}</p>
+                        <p className="font-medium text-lg">{accolade.title}</p>
                         <p className="text-muted-foreground text-sm">{accolade.firm}</p>
                     </div>
                     <ArrowRight className="h-6 w-6 text-primary"/>
@@ -206,13 +208,13 @@ const CtaSection = () => {
     <section className="bg-white text-black rounded-2xl p-4">
       <div className="container mx-auto px-4 md:px-6 text-center py-24">
         <div className="flex justify-between items-center mb-12">
-            <p className="text-sm font-semibold">AETHER VISION©</p>
+            <p className="text-sm font-medium">AETHER VISION©</p>
             <div>
-                <Link href="#" className="text-sm font-semibold px-4" prefetch={false}>LINKEDIN</Link>
-                <Link href="#" className="text-sm font-semibold px-4" prefetch={false}>X / TWITTER</Link>
+                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
+                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>X / TWITTER</Link>
             </div>
         </div>
-        <h2 className="text-6xl md:text-8xl font-bold mb-8">
+        <h2 className="text-6xl md:text-8xl font-medium mb-8">
           Let's Define the <br/> Future
         </h2>
         <Button size="lg">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
@@ -260,8 +262,8 @@ export default function Home() {
         <ProjectsSection />
         <AccoladesSection />
         <CtaSection />
-        <Footer />
       </main>
+      <Footer />
     </div>
   );
 }
