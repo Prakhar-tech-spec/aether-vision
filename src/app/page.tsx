@@ -13,19 +13,19 @@ import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <span className="text-xl font-bold tracking-wider text-black">
-      Immersive Visual Agency
+    <span className="text-xl font-bold tracking-wider text-white">
+      Aether Vision
     </span>
   </Link>
 );
 
 const Header = () => {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
         <div className="flex items-center gap-4">
-          <Button variant="outline" className="border-zinc-300 text-black">Watch Showreel</Button>
+          <Button variant="outline">Watch Showreel</Button>
           <Button>Contact Us</Button>
         </div>
       </div>
@@ -40,8 +40,9 @@ const HeroSection = () => {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 text-center md:text-left">
             <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
-              Immersive <br /> <span className="text-primary">Visual</span> Agency
+              Aether Vision
             </h1>
+            <p className="text-zinc-600 max-w-md">Pioneering the future of digital experiences through cutting-edge visual design and immersive technology.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
               <Button size="lg">View Showcase</Button>
               <Button size="lg" variant="outline" className="border-zinc-300">
@@ -90,17 +91,17 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-zinc-900 text-white">
+    <section className="py-24 bg-background text-foreground">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {services.map((service, index) => (
             <Card
               key={index}
-              className="bg-zinc-800 border-zinc-700 p-8 rounded-xl"
+              className="bg-card border-border p-8 rounded-xl"
             >
               <CardContent className="p-0 space-y-4">
-                <h3 className="text-2xl font-semibold">{service.title}</h3>
-                <p className="text-zinc-400">{service.description}</p>
+                <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
+                <p className="text-muted-foreground">{service.description}</p>
                 <div className="flex flex-wrap gap-2">
                   {service.tags.map((tag) => (
                     <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
@@ -183,15 +184,15 @@ const AccoladesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-zinc-900 text-white">
+    <section className="py-24 bg-background text-foreground">
       <div className="container mx-auto px-4 md:px-6">
         <h2 className="text-3xl font-bold mb-12">Accolades</h2>
         <div className="space-y-8">
             {accolades.map((accolade, index) => (
-                <div key={index} className="flex justify-between items-center border-b border-zinc-700 pb-4">
+                <div key={index} className="flex justify-between items-center border-b border-border pb-4">
                     <div>
                         <p className="font-semibold text-lg">{accolade.title}</p>
-                        <p className="text-zinc-400 text-sm">{accolade.firm}</p>
+                        <p className="text-muted-foreground text-sm">{accolade.firm}</p>
                     </div>
                     <ArrowRight className="h-6 w-6 text-primary"/>
                 </div>
@@ -235,16 +236,16 @@ const CtaSection = () => {
 
 const Footer = () => {
   return (
-    <footer className="py-8 bg-zinc-900 text-white">
+    <footer className="py-8 bg-background text-foreground">
       <div className="container mx-auto px-4 md:px-6">
-        <Separator className="mb-8 bg-zinc-700" />
+        <Separator className="mb-8 bg-border" />
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-zinc-400">
-            &copy; 2024 Immersive Visual Agency.
+          <p className="text-sm text-muted-foreground">
+            &copy; 2024 Aether Vision.
           </p>
           <div className="flex gap-4">
-            <Link href="#" prefetch={false} className="text-sm text-zinc-400 hover:text-primary transition-colors">Privacy Policy</Link>
-            <Link href="#" prefetch={false} className="text-sm text-zinc-400 hover:text-primary transition-colors">Terms of Service</Link>
+            <Link href="#" prefetch={false} className="text-sm text-muted-foreground hover:text-primary transition-colors">Privacy Policy</Link>
+            <Link href="#" prefetch={false} className="text-sm text-muted-foreground hover:text-primary transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
@@ -254,7 +255,7 @@ const Footer = () => {
 
 export default function Home() {
   return (
-    <div className="bg-white text-black min-h-screen antialiased">
+    <div className="bg-background text-foreground min-h-screen antialiased">
       <Header />
       <main className="flex-grow">
         <HeroSection />
