@@ -209,8 +209,8 @@ const AccoladesSection = () => {
 const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4">
-      <div className="container mx-auto px-4 md:px-6 text-center py-4">
-        <div className="flex h-20 items-center justify-between px-4 md:px-6 mb-4">
+      <div className="container mx-auto px-4 md:px-6 text-center">
+        <div className="flex h-20 items-center justify-between px-4 md:px-6">
           <Logo />
           <div className="hidden md:flex items-center gap-6">
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
@@ -218,15 +218,15 @@ const CtaSection = () => {
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
         </div>
-        <h2 className="text-6xl md:text-8xl font-medium mb-6">
+        <h2 className="text-6xl md:text-8xl font-medium mb-4">
           Let's Define the <br/> Future
         </h2>
         <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
-        <div className="relative flex justify-center items-center mt-2">
+        <div className="relative flex justify-center items-center">
             <Image
               src="https://placehold.co/400x400.png"
-              width={350}
-              height={350}
+              width={300}
+              height={300}
               alt="Futuristic Robot"
               className="z-10"
               data-ai-hint="futuristic robot liquid metal"
