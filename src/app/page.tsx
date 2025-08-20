@@ -36,7 +36,7 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-20 text-center min-h-screen flex flex-col justify-center">
+      <div className="container mx-auto px-4 md:px-6 pt-20 text-center flex flex-col justify-between" style={{ height: 'calc(100vh - 2rem)' }}>
         <div className="relative">
           <h1 className="text-7xl md:text-9xl font-medium tracking-tighter relative z-10">
             Immersive
@@ -44,26 +44,23 @@ const HeroSection = () => {
             <span className="text-primary">Visual</span> Agency
           </h1>
         </div>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center z-20 mt-auto pt-12">
-          <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
-          <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
-            WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
-          </Button>
-        </div>
-        
-        <div className="flex justify-between items-end mt-auto mb-4 w-full px-4 md:px-6 pt-8">
-            <p className="text-sm font-medium">AETHER VISION©</p>
-            <Image
-              src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
-              width={450}
-              height={450}
-              alt="Futuristic Robot"
-              className="z-0 object-contain inline-block"
-              data-ai-hint="futuristic robot liquid metal"
-            />
-            <div>
-                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>LINKEDIN</Link>
-                <Link href="#" className="text-sm font-medium px-4" prefetch={false}>X / TWITTER</Link>
+
+        <div className="relative mt-auto flex-grow flex justify-center items-end">
+            <div className="absolute bottom-12 left-0 right-0 z-0">
+                <Image
+                  src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
+                  width={450}
+                  height={450}
+                  alt="Futuristic Robot"
+                  className="object-contain inline-block"
+                  data-ai-hint="futuristic robot liquid metal"
+                />
+            </div>
+            <div className="relative z-10 flex flex-col sm:flex-row gap-4 justify-center items-center pb-8">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
+                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm">
+                    WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
+                </Button>
             </div>
         </div>
       </div>
