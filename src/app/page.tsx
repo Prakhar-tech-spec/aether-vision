@@ -50,8 +50,8 @@ const HeroSection = () => {
             <div className="absolute bottom-0 left-0 right-0 z-0 flex justify-center">
                 <Image
                   src="https://i.postimg.cc/c45S7s5w/futuristic-photo-Idea-Photoroom-1.png"
-                  width={400}
-                  height={400}
+                  width={500}
+                  height={500}
                   alt="Futuristic Robot"
                   className="object-contain"
                   data-ai-hint="futuristic robot liquid metal"
