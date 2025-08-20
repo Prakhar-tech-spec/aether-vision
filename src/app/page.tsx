@@ -1,3 +1,4 @@
+
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -38,10 +39,10 @@ const HeroSection = () => {
     <section className="bg-white text-black rounded-2xl">
       <div className="container mx-auto px-4 md:px-6 pt-20 text-center flex flex-col justify-between" style={{ height: 'calc(100vh - 2rem)' }}>
         <div className="relative">
-          <h1 className="text-8xl md:text-9xl lg:text-[10rem] font-medium tracking-tighter relative z-10 leading-none">
+          <h1 className="text-6xl sm:text-8xl lg:text-[10rem] font-medium tracking-tighter relative z-10 leading-none">
             Immersive
             <br />
-            <span className="text-primary">Visual</span> Agency
+            <span className="text-primary">Visual Agency</span>
           </h1>
         </div>
 
