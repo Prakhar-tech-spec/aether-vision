@@ -96,7 +96,8 @@ const ServicesSection = () => {
 
   return (
     <section className="py-4 bg-background text-foreground">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
         {services.map((service, index) => (
           <Card
             key={index}
@@ -113,6 +114,7 @@ const ServicesSection = () => {
             </CardContent>
           </Card>
         ))}
+        </div>
       </div>
     </section>
   );
@@ -261,24 +263,26 @@ export default function Home() {
       <div className="rounded-2xl overflow-hidden border border-border">
         <Header />
         <main>
-        <div className="rounded-2xl overflow-hidden">
-        <HeroSection />
-        </div>
-        <div className="rounded-2xl overflow-hidden">
-        <ServicesSection />
-        </div>
-        <div className="rounded-2xl overflow-hidden">
-        <ProjectsSection />
-        </div>
-        <div className="rounded-2xl overflow-hidden">
-        <AccoladesSection />
-        </div>
-        <div className="rounded-2xl overflow-hidden">
-        <CtaSection />
-        </div>
-        <div className="rounded-2xl overflow-hidden">
-        <Footer />
-        </div>
+          <div className="space-y-4">
+            <div className="rounded-2xl overflow-hidden">
+              <HeroSection />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <ServicesSection />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <ProjectsSection />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <AccoladesSection />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <CtaSection />
+            </div>
+            <div className="rounded-2xl overflow-hidden">
+              <Footer />
+            </div>
+          </div>
         </main>
       </div>
     </div>
