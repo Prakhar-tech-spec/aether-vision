@@ -1,53 +1,33 @@
+import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
 } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import {
-  Award,
-  Bot,
-  BrainCircuit,
-  Code,
-  Cpu,
-  Github,
-  Linkedin,
-  Twitter,
-  Zap,
+  ArrowRight,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <svg
-      width="32"
-      height="32"
-      viewBox="0 0 24 24"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      className="text-primary"
-    >
-      <path
-        d="M12 2L2 22H4.5L6.5 17H17.5L19.5 22H22L12 2ZM7.75 15L12 5.5L16.25 15H7.75Z"
-        fill="currentColor"
-      />
-    </svg>
-    <span className="text-xl font-medium tracking-wider text-white">
-      Aether Vision
+    <span className="text-xl font-bold tracking-wider text-black">
+      Immersive Visual Agency
     </span>
   </Link>
 );
 
 const Header = () => {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-sm">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-sm">
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
-        <Button>Contact Us</Button>
+        <div className="flex items-center gap-4">
+          <Button variant="outline" className="border-zinc-300 text-black">Watch Showreel</Button>
+          <Button>Contact Us</Button>
+        </div>
       </div>
     </header>
   );
@@ -55,34 +35,28 @@ const Header = () => {
 
 const HeroSection = () => {
   return (
-    <section className="pt-20">
+    <section className="pt-20 bg-white text-black">
       <div className="container mx-auto px-4 md:px-6 py-24 md:py-32">
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6 text-center md:text-left">
-            <h1 className="text-4xl md:text-6xl font-medium tracking-tighter">
-              Crafting Digital <span className="text-primary">Futures</span>
+            <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
+              Immersive <br /> <span className="text-primary">Visual</span> Agency
             </h1>
-            <p className="text-lg text-muted-foreground max-w-lg mx-auto md:mx-0">
-              Aether Vision is a collective of designers, developers, and AI
-              enthusiasts dedicated to building the next generation of digital
-              experiences.
-            </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-              <Button size="lg">Explore Our Work</Button>
-              <Button size="lg" variant="outline">
-                Learn More
+              <Button size="lg">View Showcase</Button>
+              <Button size="lg" variant="outline" className="border-zinc-300">
+                Watch Showreel
               </Button>
             </div>
           </div>
           <div className="relative flex justify-center items-center">
-            <div className="absolute inset-0 bg-primary/10 rounded-full blur-3xl -z-10"></div>
             <Image
               src="https://placehold.co/600x600.png"
               width={600}
               height={600}
               alt="Futuristic Robot"
-              className="rounded-xl z-10 shadow-2xl"
-              data-ai-hint="futuristic robot"
+              className="z-10"
+              data-ai-hint="futuristic robot liquid metal"
             />
           </div>
         </div>
@@ -91,74 +65,47 @@ const HeroSection = () => {
   );
 };
 
-const ServiceShowcase = () => {
+const ServicesSection = () => {
   const services = [
     {
-      icon: Bot,
-      title: "AI Automation",
-      description:
-        "Streamline your operations with intelligent automation and custom AI models.",
+      title: "Digital sculpting",
+      description: "We transform concepts into tangible visual creations. Our expert team uses high-end 3D modeling, photorealistic rendering, and dynamic animation, meticulously crafted to captivate audiences across any digital platform.",
+      tags: ["3D Modeling", "Motion Graphics", "Unreal Engine"],
     },
     {
-      icon: Code,
-      title: "Web & App Development",
-      description:
-        "Bespoke web and mobile applications engineered for performance and scale.",
+      title: "Immersive narratives",
+      description: "Beyond pixels, we build stories that resonate. Our art direction team's innovative creative strategy with a deep understanding of user psychology enables us to craft moving experiences that not only look stunning but also deeply engage and connect.",
+      tags: ["Creative Direction", "Strategic Storytelling", "Experience Design"],
     },
     {
-      icon: BrainCircuit,
-      title: "Data Science & ML",
-      description:
-        "Unlock insights from your data with machine learning and predictive analytics.",
+      title: "Interactive Ecosystems",
+      description: "We engineer dynamic digital environments where users don't just view, but actively participate. From complex web applications with seamless user flows to advanced immersive installations, we focus on building living platforms that respond and evolve with every interaction.",
+      tags: ["Web & App", "User Experience", "Custom Interaction"],
     },
     {
-      icon: Cpu,
-      title: "Cloud Architecture",
-      description:
-        "Build robust, scalable, and secure cloud infrastructure for your applications.",
-    },
-    {
-      icon: Zap,
-      title: "Digital Transformation",
-      description:
-        "Modernize your legacy systems and embrace a future-proof digital strategy.",
-    },
-    {
-      icon: Award,
-      title: "UI/UX Design",
-      description:
-        "Create intuitive and beautiful user interfaces that delight your customers.",
+      title: "Futuristic Branding",
+      description: "Beyond traditional identity, we craft brand narratives that resonate in today's digital landscape. We develop comprehensive strategies that blend motion, identity, and sonic branding elements that position your brand as a visionary leader in the ever-evolving discipline of motion.",
+      tags: ["Motion Identity", "Sonic Branding", "Brand Experience"],
     },
   ];
 
   return (
-    <section className="py-24 bg-card/50">
+    <section className="py-24 bg-zinc-900 text-white">
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-medium tracking-tight">
-            Transforming Ideas into Reality
-          </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Our expertise spans the full spectrum of digital innovation, from
-            concept to execution.
-          </p>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {services.map((service, index) => (
             <Card
               key={index}
-              className="bg-background/50 border-border/50 hover:border-primary transition-all duration-300 transform hover:-translate-y-2 flex flex-col"
+              className="bg-zinc-800 border-zinc-700 p-8 rounded-xl"
             >
-              <CardHeader>
-                <div className="bg-primary/10 text-primary p-3 rounded-md w-fit">
-                  <service.icon className="w-8 h-8" />
+              <CardContent className="p-0 space-y-4">
+                <h3 className="text-2xl font-semibold">{service.title}</h3>
+                <p className="text-zinc-400">{service.description}</p>
+                <div className="flex flex-wrap gap-2">
+                  {service.tags.map((tag) => (
+                    <Badge key={tag} variant="outline" className="border-zinc-600 text-zinc-300">{tag}</Badge>
+                  ))}
                 </div>
-              </CardHeader>
-              <CardContent className="space-y-2 flex-grow">
-                <CardTitle className="text-xl font-medium">
-                  {service.title}
-                </CardTitle>
-                <CardDescription>{service.description}</CardDescription>
               </CardContent>
             </Card>
           ))}
@@ -168,61 +115,119 @@ const ServiceShowcase = () => {
   );
 };
 
-const AccoladesDisplay = () => {
-  const accolades = [
-    "Innovation in AI Award - 2024",
-    "Top Web Agency - TechReview",
-    "Best UI/UX of the Year - Design Weekly",
-    "Awwwards Site of the Day",
+const ProjectsSection = () => {
+  const projects = [
+    {
+      title: "QUANTUM GATEWAY",
+      tags: ["3D Rendering", "Motion Identity", "Dynamic Web App"],
+      description: "An interactive portal for a technology conference that allows users to explore what's possible when art and tech converge. We built an immersive WebGL experience that simulated traveling through a quantum gateway.",
+      imageUrl: "https://placehold.co/800x600.png",
+      dataAiHint: "abstract silver chrome",
+    },
+    {
+      title: "CHRONO-SPHERE",
+      tags: ["Motion Graphics", "Art Direction", "Dynamic Web Design"],
+      description: "An aromatic launch video and accompanying microsite for a luxury timepiece collection, blending live-action mechanical details through advanced VFX and a seamless website design.",
+      imageUrl: "https://placehold.co/800x600.png",
+      dataAiHint: "watch gears red abstract",
+    },
+    {
+      title: "BIO-LUMINA",
+      tags: ["Film Content", "Art Direction", "Sonic Branding"],
+      description: "An interactive web experiment for a biotech start-up that allowed users to digitally manipulate cellular growth processes through advanced 3D models and an AI soundscape.",
+      imageUrl: "https://placehold.co/800x600.png",
+      dataAiHint: "glowing cells microscope",
+    },
   ];
 
   return (
-    <section className="py-24">
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-medium tracking-tight">
-            Recognized for Excellence
-          </h2>
-          <p className="text-lg text-muted-foreground">
-            Our commitment to quality has not gone unnoticed.
-          </p>
-        </div>
-        <div className="flex flex-wrap justify-center items-center gap-x-12 gap-y-8">
-          {accolades.map((accolade, index) => (
-            <div
-              key={index}
-              className="text-center flex items-center gap-3 text-lg text-muted-foreground"
-            >
-              <Award className="w-6 h-6 text-primary" />
-              <span>{accolade}</span>
+    <section className="py-24 bg-white text-black">
+      <div className="container mx-auto px-4 md:px-6 space-y-20">
+        {projects.map((project, index) => (
+          <div key={index} className="grid md:grid-cols-2 gap-12 items-center">
+            <div className={`space-y-4 ${index % 2 !== 0 ? 'md:order-2' : ''}`}>
+              <p className="text-sm text-zinc-500">PROJECT</p>
+              <h2 className="text-3xl font-bold">{project.title}</h2>
+              <div className="flex flex-wrap gap-2">
+                {project.tags.map(tag => (
+                   <Badge key={tag} variant="outline" className="border-zinc-300 text-zinc-600">{tag}</Badge>
+                ))}
+              </div>
+              <p className="text-zinc-600 max-w-md">{project.description}</p>
+              <Button variant="link" className="text-primary px-0">Explore Now <ArrowRight className="ml-2 h-4 w-4" /></Button>
             </div>
-          ))}
+            <div className={`${index % 2 !== 0 ? 'md:order-1' : ''}`}>
+              <Image
+                src={project.imageUrl}
+                width={800}
+                height={600}
+                alt={project.title}
+                className="rounded-xl"
+                data-ai-hint={project.dataAiHint}
+              />
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+
+const AccoladesSection = () => {
+  const accolades = [
+    { title: "2025 Grand Prix for Visual Innovation", firm: "THINKMOTIVE" },
+    { title: "2024 FWA Site of the Day: SYNAPTIC OASIS", firm: "AETHER-MOTION AWARDS" },
+    { title: "2023 Awwwards Site of the Month: Novatech", firm: "ACME DYNAMICS" },
+    { title: "Leading Innovator in Digital Realities, Forbes 30", firm: "PIXEL AWARDS" },
+  ];
+
+  return (
+    <section className="py-24 bg-zinc-900 text-white">
+      <div className="container mx-auto px-4 md:px-6">
+        <h2 className="text-3xl font-bold mb-12">Accolades</h2>
+        <div className="space-y-8">
+            {accolades.map((accolade, index) => (
+                <div key={index} className="flex justify-between items-center border-b border-zinc-700 pb-4">
+                    <div>
+                        <p className="font-semibold text-lg">{accolade.title}</p>
+                        <p className="text-zinc-400 text-sm">{accolade.firm}</p>
+                    </div>
+                    <ArrowRight className="h-6 w-6 text-primary"/>
+                </div>
+            ))}
         </div>
       </div>
     </section>
   );
 };
 
-const ConcludingSection = () => {
+
+const CtaSection = () => {
   return (
-    <section className="py-24 bg-card/50">
-      <div className="container mx-auto px-4 md:px-6">
-        <div className="bg-primary rounded-lg p-12 md:p-20 text-center space-y-6 shadow-2xl shadow-primary/20">
-          <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-primary-foreground">
-            Pioneering the Future, Today.
-          </h2>
-          <p className="text-lg text-primary-foreground/80 max-w-3xl mx-auto">
-            We are constantly exploring new frontiers in technology to create
-            what's next. Let's build the future together.
-          </p>
-          <Button
-            size="lg"
-            variant="secondary"
-            className="bg-white text-primary hover:bg-white/90"
-          >
-            Start a Project
-          </Button>
+    <section className="py-24 bg-white text-black">
+      <div className="container mx-auto px-4 md:px-6 text-center">
+        <div className="flex justify-between items-center mb-12">
+            <p className="text-sm font-semibold">AETHER VISION©</p>
+            <div>
+                <Link href="#" className="text-sm font-semibold px-4" prefetch={false}>LINKEDIN</Link>
+                <Link href="#" className="text-sm font-semibold px-4" prefetch={false}>X / TWITTER</Link>
+            </div>
         </div>
+        <h2 className="text-6xl md:text-8xl font-bold mb-8">
+          Let's Define the <br/> Future
+        </h2>
+        <Button size="lg">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
+        <div className="relative flex justify-center items-center mt-16">
+            <Image
+              src="https://placehold.co/400x400.png"
+              width={400}
+              height={400}
+              alt="Futuristic Robot"
+              className="z-10"
+              data-ai-hint="futuristic robot liquid metal"
+            />
+          </div>
       </div>
     </section>
   );
@@ -230,23 +235,16 @@ const ConcludingSection = () => {
 
 const Footer = () => {
   return (
-    <footer className="py-8">
+    <footer className="py-8 bg-zinc-900 text-white">
       <div className="container mx-auto px-4 md:px-6">
-        <Separator className="mb-8" />
+        <Separator className="mb-8 bg-zinc-700" />
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-sm text-muted-foreground">
-            &copy; 2024 Aether Vision. All Rights Reserved.
+          <p className="text-sm text-zinc-400">
+            &copy; 2024 Immersive Visual Agency.
           </p>
           <div className="flex gap-4">
-            <Link href="#" prefetch={false}>
-              <Twitter className="w-5 h-5 text-muted-foreground hover:text-primary transition-colors" />
-            </Link>
-            <Link href="#" prefetch={false}>
-              <Github className="w-5 h-5 text-muted-foreground hover:text-primary transition-colors" />
-            </Link>
-            <Link href="#" prefetch={false}>
-              <Linkedin className="w-5 h-5 text-muted-foreground hover:text-primary transition-colors" />
-            </Link>
+            <Link href="#" prefetch={false} className="text-sm text-zinc-400 hover:text-primary transition-colors">Privacy Policy</Link>
+            <Link href="#" prefetch={false} className="text-sm text-zinc-400 hover:text-primary transition-colors">Terms of Service</Link>
           </div>
         </div>
       </div>
@@ -256,13 +254,14 @@ const Footer = () => {
 
 export default function Home() {
   return (
-    <div className="bg-background text-foreground min-h-screen antialiased">
+    <div className="bg-white text-black min-h-screen antialiased">
       <Header />
       <main className="flex-grow">
         <HeroSection />
-        <ServiceShowcase />
-        <AccoladesDisplay />
-        <ConcludingSection />
+        <ServicesSection />
+        <ProjectsSection />
+        <AccoladesSection />
+        <CtaSection />
       </main>
       <Footer />
     </div>
