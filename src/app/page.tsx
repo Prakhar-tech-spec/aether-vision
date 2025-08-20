@@ -101,7 +101,7 @@ const ServicesSection = () => {
           {services.map((service, index) => (
             <Card
               key={index}
-              className="bg-card border-border p-8 rounded-xl flex flex-col"
+              className="bg-card border-border p-8 rounded-xl flex flex-col h-[350px]"
             >
               <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
                 <h3 className="text-2xl font-semibold text-foreground">{service.title}</h3>
