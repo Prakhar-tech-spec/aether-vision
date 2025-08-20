@@ -98,7 +98,7 @@ const ServicesSection = () => {
 
   return (
     <section>
-      <div className="container mx-auto px-0">
+      <div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {services.map((service, index) => (
           <Card
