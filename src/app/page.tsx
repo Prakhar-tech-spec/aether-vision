@@ -14,7 +14,7 @@ import Link from "next/link";
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
-    <span className="font-medium">AETHER</span>
+    <span className="font-medium text-black">AETHER</span>
   </Link>
 );
 
@@ -24,9 +24,9 @@ const Header = () => {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Logo />
         <div className="hidden md:flex items-center gap-6">
-          <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
       </div>
     </header>
