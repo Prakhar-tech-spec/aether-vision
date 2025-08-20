@@ -209,7 +209,7 @@ const AccoladesSection = () => {
 const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4">
-      <div className="container mx-auto px-4 md:px-6 text-center">
+      <div className="container mx-auto px-4 md:px-6 text-center py-0">
         <div className="flex h-20 items-center justify-between px-4 md:px-6">
           <Logo />
           <div className="hidden md:flex items-center gap-6">
@@ -222,9 +222,9 @@ const CtaSection = () => {
           Let's Define the <br/> Future
         </h2>
         <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
-        <div className="relative flex justify-center items-center">
+        <div className="relative flex justify-center items-center pt-0 mt-0">
             <Image
-              src="https://placehold.co/400x400.png"
+              src="https://i.postimg.cc/SQXSZTHw/12841965394.png"
               width={300}
               height={300}
               alt="Futuristic Robot"
