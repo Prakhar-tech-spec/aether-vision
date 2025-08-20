@@ -42,7 +42,7 @@ const HeroSection = () => {
           <h1 className="text-6xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
           </h1>
-          <h2 className="text-6xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-[-0.25rem] sm:mt-[-0.5rem] lg:mt-[-1rem]">
+          <h2 className="text-6xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-[-2rem] sm:mt-[-3.5rem] lg:mt-[-6.5rem]">
             <span className="text-primary">Visual</span> Agency
           </h2>
         </div>
@@ -196,7 +196,7 @@ const AccoladesSection = () => {
                         <p className="font-medium text-lg">{accolade.title}</p>
                         <p className="text-muted-foreground text-sm">{accolade.firm}</p>
                     </div>
-                    <ArrowRight className="h-6 w-6 text-primary"/>
+                    <ArrowUpRight className="h-6 w-6 text-primary"/>
                 </div>
             ))}
         </div>
@@ -209,8 +209,8 @@ const AccoladesSection = () => {
 const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4">
-      <div className="container mx-auto px-4 md:px-6 text-center py-24">
-        <div className="flex h-20 items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6 text-center py-12">
+        <div className="flex h-20 items-center justify-between px-4 md:px-6 mb-8">
           <Logo />
           <div className="hidden md:flex items-center gap-6">
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
@@ -222,7 +222,7 @@ const CtaSection = () => {
           Let's Define the <br/> Future
         </h2>
         <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
-        <div className="relative flex justify-center items-center mt-16">
+        <div className="relative flex justify-center items-center mt-8">
             <Image
               src="https://placehold.co/400x400.png"
               width={400}
