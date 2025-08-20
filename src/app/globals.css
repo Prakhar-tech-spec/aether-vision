@@ -20,7 +20,7 @@
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 270 4% 20%;
+    --border: 280 4% 10%;
     --input: 270 4% 20%;
     --ring: 259 95% 68%;
     --chart-1: 220 70% 50%;
@@ -47,7 +47,7 @@
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 270 4% 20%;
+    --border: 280 4% 10%;
     --input: 270 4% 20%;
     --ring: 259 95% 68%;
   }
