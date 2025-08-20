@@ -42,7 +42,7 @@ const HeroSection = () => {
           <h1 className="text-6xl sm:text-8xl lg:text-[10rem] font-medium tracking-tighter relative z-10 leading-none">
             Immersive
             <br />
-            <span className="text-primary">Visual Agency</span>
+            <span className="text-primary">Visual</span> Agency
           </h1>
         </div>
 
