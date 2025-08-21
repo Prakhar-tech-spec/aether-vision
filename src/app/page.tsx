@@ -67,7 +67,7 @@ const HeroSection = () => {
           <h1 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
           </h1>
-          <h2 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none -mt-4 sm:-mt-8">
+          <h2 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-2 sm:-mt-8">
             <div className="flex items-center justify-center whitespace-nowrap">
               <span className="text-primary">Visual</span>&nbsp;Agency
             </div>
@@ -298,3 +298,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
