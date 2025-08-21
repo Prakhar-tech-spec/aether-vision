@@ -1,17 +1,22 @@
 
+"use client";
+
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
 } from "@/components/ui/card";
-import { Separator } from "@/components/ui/separator";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import {
   ArrowRight,
   ArrowUpRight,
+  Menu,
 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import React from 'react';
+
 
 const Logo = () => (
   <Link href="#" className="flex items-center gap-2" prefetch={false}>
@@ -29,6 +34,23 @@ const Header = () => {
           <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
           <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
+        <div className="md:hidden">
+          <Sheet>
+            <SheetTrigger asChild>
+              <Button variant="ghost" size="icon">
+                <Menu className="h-6 w-6 text-black" />
+                <span className="sr-only">Toggle navigation menu</span>
+              </Button>
+            </SheetTrigger>
+            <SheetContent side="right">
+              <div className="grid gap-4 p-6">
+                <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+                <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+              </div>
+            </SheetContent>
+          </Sheet>
+        </div>
       </div>
     </header>
   );
@@ -37,12 +59,12 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-24 text-center flex flex-col justify-between" style={{ height: 'calc(100vh + 12rem)' }}>
+      <div className="container mx-auto px-4 md:px-6 pt-24 text-center flex flex-col justify-between h-[100vh] md:h-auto lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
-          <h1 className="text-6xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
+          <h1 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
           </h1>
-          <h2 className="text-6xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none -mt-8">
+          <h2 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none -mt-4 sm:-mt-8">
             <span className="text-primary">Visual</span> Agency
           </h2>
         </div>
@@ -54,13 +76,13 @@ const HeroSection = () => {
                   width={650}
                   height={650}
                   alt="Futuristic Robot"
-                  className="object-contain"
+                  className="object-contain w-[400px] h-auto sm:w-[650px]"
                   data-ai-hint="futuristic robot liquid metal"
                 />
             </div>
             <div className="relative z-20 flex flex-col sm:flex-row gap-4 justify-center items-center pb-8">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
-                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full text-xs sm:text-sm">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
+                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs sm:text-sm">
                     WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
                 </Button>
             </div>
@@ -100,7 +122,7 @@ const ServicesSection = () => {
         {services.map((service, index) => (
           <Card
             key={index}
-            className="bg-card border-border p-8 rounded-xl flex flex-col h-[380px]"
+            className="bg-card border-border p-8 rounded-xl flex flex-col h-auto md:h-[380px]"
           >
             <CardContent className="p-0 space-y-4 flex flex-col flex-grow">
               <h3 className="text-2xl font-medium text-foreground">{service.title}</h3>
@@ -145,12 +167,12 @@ const ProjectsSection = () => {
 
   return (
     <section className="bg-white text-black rounded-2xl p-4">
-      <div className="container mx-auto px-4 md:px-6 space-y-20 py-24">
+      <div className="container mx-auto px-4 md:px-6 space-y-12 md:space-y-20 py-12 md:py-24">
         {projects.map((project, index) => (
-          <div key={index} className="grid md:grid-cols-2 gap-12 items-center">
+          <div key={index} className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className={`space-y-4 ${index % 2 !== 0 ? 'md:order-2' : ''}`}>
               <p className="text-sm text-zinc-500">PROJECT</p>
-              <h2 className="text-3xl font-medium">{project.title}</h2>
+              <h2 className="text-2xl md:text-3xl font-medium">{project.title}</h2>
               <div className="flex flex-wrap gap-2">
                 {project.tags.map(tag => (
                    <Badge key={tag} variant="outline" className="border-zinc-300 text-zinc-600">{tag}</Badge>
@@ -187,16 +209,16 @@ const AccoladesSection = () => {
 
   return (
     <section className="bg-card text-foreground rounded-2xl p-4">
-      <div className="container mx-auto px-4 md:px-6 py-24">
-        <h2 className="text-3xl font-medium mb-12 text-foreground">Accolades</h2>
+      <div className="container mx-auto px-4 md:px-6 py-12 md:py-24">
+        <h2 className="text-2xl md:text-3xl font-medium mb-8 md:mb-12 text-foreground">Accolades</h2>
         <div className="space-y-8">
             {accolades.map((accolade, index) => (
                 <div key={index} className="flex justify-between items-center border-b border-border pb-4">
-                    <div>
-                        <p className="font-medium text-lg">{accolade.title}</p>
+                    <div className="max-w-[80%]">
+                        <p className="font-medium text-base md:text-lg">{accolade.title}</p>
                         <p className="text-muted-foreground text-sm">{accolade.firm}</p>
                     </div>
-                    <ArrowUpRight className="h-6 w-6 text-primary"/>
+                    <ArrowUpRight className="h-6 w-6 text-primary flex-shrink-0"/>
                 </div>
             ))}
         </div>
@@ -208,7 +230,7 @@ const AccoladesSection = () => {
 
 const CtaSection = () => {
   return (
-    <section className="bg-white text-black rounded-2xl p-4">
+    <section className="bg-white text-black rounded-2xl p-4 overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 text-center py-0">
         <div className="flex h-20 items-center justify-between px-4 md:px-6">
           <Logo />
@@ -217,9 +239,26 @@ const CtaSection = () => {
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
+           <div className="md:hidden">
+            <Sheet>
+                <SheetTrigger asChild>
+                <Button variant="ghost" size="icon">
+                    <Menu className="h-6 w-6 text-black" />
+                    <span className="sr-only">Toggle navigation menu</span>
+                </Button>
+                </SheetTrigger>
+                <SheetContent side="right">
+                <div className="grid gap-4 p-6">
+                    <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+                    <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                    <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                </div>
+                </SheetContent>
+            </Sheet>
+           </div>
         </div>
-        <h2 className="text-6xl md:text-8xl font-medium mb-4">
-          Let's Define the <br/> Future
+        <h2 className="text-4xl md:text-8xl font-medium mb-4">
+          Let's Define the <br className="hidden md:block" /> Future
         </h2>
         <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
         <div className="relative flex justify-center items-center pt-0 mt-8">
@@ -228,7 +267,7 @@ const CtaSection = () => {
               width={300}
               height={300}
               alt="Futuristic Robot"
-              className="z-10 relative top-4"
+              className="z-10 relative top-4 w-[200px] h-auto md:w-[300px]"
               data-ai-hint="futuristic robot liquid metal"
             />
           </div>
@@ -251,3 +290,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
