@@ -62,12 +62,12 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-20 md:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-auto lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-16 md:pt-20 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-auto lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
           </h1>
-          <h2 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-2 sm:-mt-8">
+          <h2 className="text-5xl sm:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-2 sm:-mt-4 lg:-mt-8">
             <div className="flex items-center justify-center whitespace-nowrap">
               <span className="text-primary">Visual</span>&nbsp;Agency
             </div>
