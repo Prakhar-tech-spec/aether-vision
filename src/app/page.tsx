@@ -37,7 +37,7 @@ const Header = () => {
         <div className="md:hidden">
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
+              <Button variant="ghost" size="icon" className="hover:bg-transparent">
                 <Menu className="h-6 w-6 text-black" />
                 <span className="sr-only">Toggle navigation menu</span>
               </Button>
@@ -62,7 +62,7 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-20 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[90vh] lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
@@ -81,18 +81,18 @@ const HeroSection = () => {
                   width={650}
                   height={650}
                   alt="Futuristic Robot"
-                  className="object-contain w-[400px] h-auto md:w-[150px] lg:w-[650px]"
+                  className="object-contain w-[400px] h-auto md:w-[130px] lg:w-[650px]"
                   data-ai-hint="futuristic robot liquid metal"
                 />
             </div>
             <div className="relative z-20 flex flex-row gap-2 justify-center items-center pb-8">
                 <Button size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full text-xs px-4 py-2">
-                  <span className="md:hidden">PORTFOLIO</span>
+                  <span className="md:hidden">Portfolio</span>
                   <span className="hidden md:inline">OUR PORTFOLIO</span>
                   <ArrowUpRight className="ml-1 h-3 w-3" />
                 </Button>
                 <Button size="sm" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs px-4 py-2">
-                    <span className="md:hidden">SHOWREEL</span>
+                    <span className="md:hidden">Showreel</span>
                     <span className="hidden md:inline">WATCH SHOWREEL</span>
                     <ArrowUpRight className="ml-1 h-3 w-3" />
                 </Button>
@@ -253,7 +253,7 @@ const CtaSection = () => {
            <div className="md:hidden">
             <Sheet>
                 <SheetTrigger asChild>
-                <Button variant="ghost" size="icon">
+                <Button variant="ghost" size="icon" className="hover:bg-transparent">
                     <Menu className="h-6 w-6 text-black" />
                     <span className="sr-only">Toggle navigation menu</span>
                 </Button>
