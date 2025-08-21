@@ -62,12 +62,12 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-16 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-24 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
           </h1>
-          <h2 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-2 lg:-mt-8">
+          <h2 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-0 leading-none mt-2 md:-mt-4 lg:-mt-8">
             <div className="flex items-center justify-center whitespace-nowrap">
               <span className="text-primary">Visual</span>&nbsp;Agency
             </div>
@@ -81,14 +81,14 @@ const HeroSection = () => {
                   width={650}
                   height={650}
                   alt="Futuristic Robot"
-                  className="object-contain w-[400px] h-auto md:w-[450px] lg:w-[650px]"
+                  className="object-contain w-[400px] h-auto md:w-[250px] lg:w-[650px]"
                   data-ai-hint="futuristic robot liquid metal"
                 />
             </div>
-            <div className="relative z-20 flex flex-col sm:flex-row gap-4 justify-center items-center pb-8">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full text-xs sm:text-sm">OUR PORTFOLIO <ArrowUpRight className="ml-2 h-4 w-4" /></Button>
-                <Button size="lg" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs sm:text-sm">
-                    WATCH SHOWREEL <ArrowUpRight className="ml-2 h-4 w-4" />
+            <div className="relative z-20 flex flex-row gap-2 justify-center items-center pb-8">
+                <Button size="sm" className="bg-primary hover:bg-primary/90 text-primary-foreground rounded-full text-xs">OUR PORTFOLIO <ArrowUpRight className="ml-1 h-3 w-3" /></Button>
+                <Button size="sm" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs">
+                    WATCH SHOWREEL <ArrowUpRight className="ml-1 h-3 w-3" />
                 </Button>
             </div>
         </div>
