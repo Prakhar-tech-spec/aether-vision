@@ -37,7 +37,7 @@ const Header = () => {
         <div className="md:hidden">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon" className="hover:bg-transparent">
+                <Button variant="ghost" size="icon" className="hover:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0">
                   <Menu className="h-6 w-6 text-black" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
@@ -254,7 +254,7 @@ const CtaSection = () => {
            <div className="md:hidden">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
-                <Button variant="ghost" size="icon" className="hover:bg-transparent">
+                <Button variant="ghost" size="icon" className="hover:bg-transparent focus-visible:ring-0 focus-visible:ring-offset-0">
                   <Menu className="h-6 w-6 text-black" />
                   <span className="sr-only">Toggle navigation menu</span>
                 </Button>
