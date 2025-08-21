@@ -96,11 +96,13 @@ const HeroSection = () => {
                   <span className="hidden md:inline">OUR PORTFOLIO</span>
                   <ArrowUpRight className="ml-1 h-3 w-3" />
                 </Button>
-                <Button size="sm" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs px-4 py-2">
-                    <span className="md:hidden">Let's Chat</span>
-                    <span className="hidden md:inline">Let's Chat</span>
-                    <ArrowUpRight className="ml-1 h-3 w-3" />
-                </Button>
+                <Link href="https://calendly.com" target="_blank" rel="noopener noreferrer">
+                  <Button size="sm" variant="outline" className="border-zinc-300 bg-white/80 backdrop-blur-sm rounded-full text-xs px-4 py-2">
+                      <span className="md:hidden">Let's Chat</span>
+                      <span className="hidden md:inline">Let's Chat</span>
+                      <ArrowUpRight className="ml-1 h-3 w-3" />
+                  </Button>
+                </Link>
             </div>
         </div>
       </div>
@@ -314,5 +316,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
