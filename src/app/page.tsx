@@ -27,7 +27,7 @@ const Logo = () => (
 const Header = () => {
   return (
     <header className="absolute top-0 left-0 right-0 z-50 bg-transparent">
-      <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
+      <div className="container mx-auto flex h-20 items-center justify-between px-6 md:px-6">
         <Logo />
         <div className="hidden md:flex items-center gap-6">
           <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
@@ -62,7 +62,7 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[90vh] lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-24 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
@@ -81,7 +81,7 @@ const HeroSection = () => {
                   width={650}
                   height={650}
                   alt="Futuristic Robot"
-                  className="object-contain w-[400px] h-auto md:w-[130px] lg:w-[650px]"
+                  className="object-contain w-[400px] h-auto md:w-[230px] lg:w-[650px]"
                   data-ai-hint="futuristic robot liquid metal"
                 />
             </div>
@@ -243,7 +243,7 @@ const CtaSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl p-4 overflow-hidden">
       <div className="container mx-auto px-4 md:px-6 text-center py-0">
-        <div className="flex h-20 items-center justify-between px-4 md:px-6">
+        <div className="flex h-20 items-center justify-between px-6 md:px-6">
           <Logo />
           <div className="hidden md:flex items-center gap-6">
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
@@ -304,5 +304,7 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
