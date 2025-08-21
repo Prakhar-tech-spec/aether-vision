@@ -7,7 +7,7 @@ import {
   Card,
   CardContent,
 } from "@/components/ui/card";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -43,6 +43,9 @@ const Header = () => {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
+              <SheetHeader>
+                <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+              </SheetHeader>
               <div className="grid gap-4 p-6">
                 <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
                 <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
@@ -248,11 +251,14 @@ const CtaSection = () => {
                 </Button>
                 </SheetTrigger>
                 <SheetContent side="right">
-                <div className="grid gap-4 p-6">
-                    <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-                    <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-                    <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
-                </div>
+                  <SheetHeader>
+                    <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
+                  </SheetHeader>
+                  <div className="grid gap-4 p-6">
+                      <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+                      <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                      <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                  </div>
                 </SheetContent>
             </Sheet>
            </div>
@@ -290,5 +296,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
