@@ -81,7 +81,7 @@ const HeroSection = () => {
                   width={650}
                   height={650}
                   alt="Futuristic Robot"
-                  className="object-contain w-[400px] h-auto md:w-[500px] lg:w-[650px]"
+                  className="object-contain w-[400px] h-auto md:w-[450px] lg:w-[650px]"
                   data-ai-hint="futuristic robot liquid metal"
                 />
             </div>
