@@ -7,7 +7,7 @@ import {
   Card,
   CardContent,
 } from "@/components/ui/card";
-import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
+import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -35,24 +35,25 @@ const Header = () => {
           <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
         <div className="md:hidden">
-          <Sheet>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="hover:bg-transparent">
-                <Menu className="h-6 w-6 text-black" />
-                <span className="sr-only">Toggle navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right">
-              <SheetHeader>
-                <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
-              </SheetHeader>
-              <div className="grid gap-4 p-6">
-                <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-                <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-                <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
-              </div>
-            </SheetContent>
-          </Sheet>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
+                <Button variant="ghost" size="icon" className="hover:bg-transparent">
+                  <Menu className="h-6 w-6 text-black" />
+                  <span className="sr-only">Toggle navigation menu</span>
+                </Button>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
         </div>
       </div>
     </header>
@@ -62,7 +63,7 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-20 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-32 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
@@ -251,24 +252,25 @@ const CtaSection = () => {
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
            <div className="md:hidden">
-            <Sheet>
-                <SheetTrigger asChild>
+            <DropdownMenu>
+              <DropdownMenuTrigger asChild>
                 <Button variant="ghost" size="icon" className="hover:bg-transparent">
-                    <Menu className="h-6 w-6 text-black" />
-                    <span className="sr-only">Toggle navigation menu</span>
+                  <Menu className="h-6 w-6 text-black" />
+                  <span className="sr-only">Toggle navigation menu</span>
                 </Button>
-                </SheetTrigger>
-                <SheetContent side="right">
-                  <SheetHeader>
-                    <SheetTitle className="sr-only">Mobile Menu</SheetTitle>
-                  </SheetHeader>
-                  <div className="grid gap-4 p-6">
-                      <Link href="#" className="text-sm font-medium flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-                      <Link href="#" className="text-sm font-medium flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-                      <Link href="#" className="text-sm font-medium flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
-                  </div>
-                </SheetContent>
-            </Sheet>
+              </DropdownMenuTrigger>
+              <DropdownMenuContent align="end">
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+              </DropdownMenuContent>
+            </DropdownMenu>
            </div>
         </div>
         <h2 className="text-4xl md:text-8xl font-medium mb-4">
@@ -304,6 +306,8 @@ export default function Home() {
     </div>
   );
 }
+
+    
 
     
 
