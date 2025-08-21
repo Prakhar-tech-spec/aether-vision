@@ -31,8 +31,9 @@ const Header = () => {
         <Logo />
         <div className="hidden md:flex items-center gap-6">
           <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">FACEBOOK <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">INSTAGRAM <ArrowUpRight className="h-4 w-4" /></Link>
+          <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">CAREERS <ArrowUpRight className="h-4 w-4" /></Link>
         </div>
         <div className="md:hidden">
             <DropdownMenu>
@@ -47,10 +48,13 @@ const Header = () => {
                   <Link href="#" className="flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem>
-                  <Link href="#" className="flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                  <Link href="#" className="flex items-center gap-1">FACEBOOK <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem>
-                  <Link href="#" className="flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                  <Link href="#" className="flex items-center gap-1">INSTAGRAM <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">CAREERS <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -63,7 +67,7 @@ const Header = () => {
 const HeroSection = () => {
   return (
     <section className="bg-white text-black rounded-2xl">
-      <div className="container mx-auto px-4 md:px-6 pt-20 md:pt-40 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
+      <div className="container mx-auto px-4 md:px-6 pt-12 md:pt-40 lg:pt-24 text-center flex flex-col justify-between h-[65vh] md:h-[95vh] lg:h-[calc(100vh+12rem)]">
         <div className="relative flex flex-col items-center">
           <h1 className="text-5xl md:text-7xl lg:text-[10rem] font-medium tracking-tighter relative z-20 leading-none">
             Immersive
@@ -248,8 +252,9 @@ const CtaSection = () => {
           <Logo />
           <div className="hidden md:flex items-center gap-6">
             <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
-            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
-            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">FACEBOOK <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">INSTAGRAM <ArrowUpRight className="h-4 w-4" /></Link>
+            <Link href="#" className="text-sm font-medium flex items-center gap-1 text-black">CAREERS <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
            <div className="md:hidden">
             <DropdownMenu>
@@ -264,10 +269,13 @@ const CtaSection = () => {
                   <Link href="#" className="flex items-center gap-1">LINKEDIN <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem>
-                  <Link href="#" className="flex items-center gap-1">BEHANCE <ArrowUpRight className="h-4 w-4" /></Link>
+                  <Link href="#" className="flex items-center gap-1">FACEBOOK <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem>
-                  <Link href="#" className="flex items-center gap-1">DRIBBLE <ArrowUpRight className="h-4 w-4" /></Link>
+                  <Link href="#" className="flex items-center gap-1">INSTAGRAM <ArrowUpRight className="h-4 w-4" /></Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem>
+                  <Link href="#" className="flex items-center gap-1">CAREERS <ArrowUpRight className="h-4 w-4" /></Link>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
@@ -306,13 +314,3 @@ export default function Home() {
     </div>
   );
 }
-
-    
-
-    
-
-    
-
-    
-
-    
