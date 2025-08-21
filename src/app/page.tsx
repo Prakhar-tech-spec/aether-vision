@@ -286,7 +286,9 @@ const CtaSection = () => {
         <h2 className="text-4xl md:text-8xl font-medium mb-4">
           Let's Define the <br className="hidden md:block" /> Future
         </h2>
-        <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
+        <Link href="https://calendly.com" target="_blank" rel="noopener noreferrer">
+          <Button size="lg" className="rounded-full">Request a Call <ArrowRight className="ml-2 h-4 w-4" /></Button>
+        </Link>
         <div className="relative flex justify-center items-center pt-0 mt-8">
             <Image
               src="https://i.postimg.cc/m2JFX1dS/Screenshot-2025-08-21-at-4-21-24-AM-Photoroom-1.png"
